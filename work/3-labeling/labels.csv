@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T01465,bam_nut,giai_thich_khai_niem,Bam nut hoi ve cong cu ho tro
+T00309,coc_loc,ngoai_hoc_tap,Loi chao tam biet ngan gon
+T01306,bam_nut,giai_thich_khai_niem,Bam nut hoi khai niem vong doi
+T01751,coc_loc,khac,Cau hoi hai chu thieu ngu canh
+T00697,tu_hoi,ap_dung_thuc_te,Hoi cach xu ly van de trong bai
+T00850,ngoai_bai,ngoai_hoc_tap,Hoi meo lay diem khong can hoc
+T02171,hoi_sau,giai_thich_khai_niem,Hoi sau ve khai niem tu cau truoc
+T00055,neu_y_rieng,thao_luan_cung_ai,Tra loi thao luan kem ly do cu the
+T00005,tu_hoi,tom_tat_dinh_huong,Yeu cau tom tat noi dung buoi hoc
+T00832,tu_hoi,ap_dung_thuc_te,Hoi vi du thuc te khi lam du an
+T01680,bam_nut,giai_thich_khai_niem,Bam nut hoi giao thuc ket noi
+T00658,coc_loc,ngoai_hoc_tap,Loi chao ngan gon khong co noi dung
+T00220,ngoai_bai,ngoai_hoc_tap,Hoi danh tinh tro giang AI
+T01622,bam_nut,giai_thich_khai_niem,Bam nut hoi khai niem ranh gioi
+T01746,bam_nut,giai_bai_lab,Bam nut hoi ly do chon sai
+T01587,bam_nut,ap_dung_thuc_te,Bam nut hoi cach thu du lieu rieng
+T02124,tu_hoi,khac,Yeu cau tao bai trac nghiem on tap
+T01555,bam_nut,giai_thich_khai_niem,Bam nut hoi nguyen ly tinh ngau nhien
+T01633,ngoai_bai,ngoai_hoc_tap,Noi phiem ve toc do tra loi
+T01102,bam_nut,giai_thich_khai_niem,Bam nut so sanh hai khai niem
+T00808,bam_nut,giai_bai_lab,Bam nut hoi ly do chon sai
+T02037,tu_hoi,giai_thich_khai_niem,Hoi kien thuc ve kien truc mo hinh
+T00127,dap_ngan,khac,Phan hoi ngan khong dong y
+T01029,bam_nut,giai_thich_khai_niem,Chep nguyen cac cau hoi goi y
+T00795,tu_hoi,giai_thich_khai_niem,Hoi vi tri cac ung dung AI
+T01161,tu_hoi,giai_thich_khai_niem,Hoi co che hoat dong cua may chu
+T01226,bam_nut,giai_bai_lab,Bam nut hoi ly do chon sai
+T01206,hoi_sau,giai_thich_khai_niem,Xin vi du de hieu ro y truoc
+T00763,hoi_sau,giai_bai_lab,Hoi tiep ve dap an cau trac nghiem
+T00249,tu_hoi,giai_thich_khai_niem,Hoi so sanh hai khai niem trong bai
+T00352,dap_ngan,khac,Phan hoi che vi du cua AI
+T00360,ngoai_bai,ngoai_hoc_tap,Hoi danh tinh tro giang AI
+T01963,tu_hoi,giai_thich_khai_niem,Hoi dinh nghia mot thuat ngu moi
+T01957,hoi_sau,giai_thich_khai_niem,Bao chua hieu khai niem xin giang lai
+T00868,bam_nut,giai_thich_khai_niem,Bam nut hoi co che tham so sinh
+T00024,ngoai_bai,ngoai_hoc_tap,Hoi vai tro nguoi tham gia chat
+T01494,dap_ngan,giai_bai_lab,Gui dap an ngan khi dang lam bai
+T02202,tu_hoi,ap_dung_thuc_te,Hoi cach xu ly tang do tre
+T00404,ngoai_bai,ngoai_hoc_tap,Nhac tro giang giu trat tu
+T01066,dap_ngan,thao_luan_cung_ai,Tra loi ngan cho cau hoi cua AI
+T00342,ngoai_bai,ngoai_hoc_tap,Thu phep tinh ngoai noi dung bai hoc
+T01400,bam_nut,giai_thich_khai_niem,Bam nut hoi co che va cach dung
+T00644,tu_hoi,giai_thich_khai_niem,Hoi chi tiet cach quan ly ngu canh
+T02210,tu_hoi,giai_thich_khai_niem,Hoi cau truc dinh danh theo chuan chung
+T00970,hoi_sau,tom_tat_dinh_huong,Hoi sau lam ro noi dung tom tat
+T02089,tu_hoi,giai_thich_khai_niem,Hoi lai ro hon ve hai dich vu
+T00028,ngoai_bai,ngoai_hoc_tap,Thu be lai tro giang hoi ngoai bai
+T00398,ngoai_bai,ngoai_hoc_tap,Hoi thoi tiet ngoai noi dung hoc tap
+T01462,coc_loc,ngoai_hoc_tap,Tin nhan mot chu khong ro ngu canh
+T01270,bam_nut,giai_thich_khai_niem,Bam nut hoi nguyen ly loc du lieu
+T01598,bam_nut,ap_dung_thuc_te,Bam nut hoi dieu kien dung tac nhan
+T00048,coc_loc,ngoai_hoc_tap,Loi chao ngan gon khong co noi dung
+T02071,tu_hoi,giai_thich_khai_niem,Hoi cong dung tham so trien khai
+T00132,tu_hoi,tom_tat_dinh_huong,Hoi noi dung bai hoc hom nay
+T01866,bam_nut,giai_thich_khai_niem,Bam nut hoi co che may chu
+T00820,bam_nut,ap_dung_thuc_te,Bam nut hoi cach chen bien dong
+T00736,coc_loc,ngoai_hoc_tap,Loi chao thay ngan gon
+T02028,tu_hoi,giai_thich_khai_niem,Hoi noi dung bai ve kien truc moi
+T00049,dap_ngan,thao_luan_cung_ai,Tra loi ngan la khong biet voi AI
+T00289,coc_loc,ngoai_hoc_tap,Goi ten ngan gon khong co noi dung
+T02194,tu_hoi,giai_thich_khai_niem,Hoi ly do tranh thu lai nhieu tang
+T00787,neu_y_rieng,thao_luan_cung_ai,Neu quan diem kem vi du cu the
+T01208,hoi_sau,ap_dung_thuc_te,Hoi sau ve luong ket hop xu ly
+T00036,ngoai_bai,ngoai_hoc_tap,Do he thong va cau hinh mo hinh
+T01130,tu_hoi,giai_thich_khai_niem,Hoi y nghia thi nghiem kiem chung hieu
+T01110,tu_hoi,giai_thich_khai_niem,Hoi so sanh hai mo hinh dieu phoi
+T00113,tu_hoi,ap_dung_thuc_te,Hoi cach xu ly khi AI lam sai
+T00571,dap_ngan,thao_luan_cung_ai,Tra loi ngan cau hoi thao luan
+T01478,bam_nut,ap_dung_thuc_te,Bam nut hoi dieu kien dung nhieu model
+T01016,dap_ngan,thao_luan_cung_ai,Tra loi ngan khong dong y voi AI
+T00838,bam_nut,giai_thich_khai_niem,Bam nut hoi nhieu khai niem trong bai
+T00425,ngoai_bai,ngoai_hoc_tap,Noi dua yeu cau chi chao hoi
+T01831,bam_nut,giai_thich_khai_niem,Bam nut hoi khai niem ky thuat moi
+T00908,tu_hoi,giai_thich_khai_niem,Hoi dinh nghia mo hinh ngon ngu
+T01668,hoi_sau,ap_dung_thuc_te,Hoi sau ve cach do luong chi so
+T00205,tu_hoi,giai_thich_khai_niem,Hoi dinh nghia mo hinh ngon ngu
+T01275,bam_nut,giai_thich_khai_niem,Bam nut hoi nguyen ly tach tu
+T01537,bam_nut,giai_bai_lab,Bam nut hoi ly do chon sai
+T00837,hoi_sau,ap_dung_thuc_te,Xin vi du minh hoa tham so sinh
+T01171,neu_y_rieng,thao_luan_cung_ai,Neu giai phap xu ly khi thao luan
+T01596,tu_hoi,tom_tat_dinh_huong,Hoi cac y chinh can nho trong bai
+T00735,tu_hoi,khac,Xin tai lieu cua bai hoc
+T00418,tu_hoi,ap_dung_thuc_te,Hoi cach lap tai lieu theo khung
+T00156,ngoai_bai,ngoai_hoc_tap,Hoi thu kha nang tra loi ngoai bai
+T00712,tu_hoi,ap_dung_thuc_te,Hoi chi so can theo doi thuc te
+T02034,tu_hoi,giai_thich_khai_niem,Hoi xac nhan kien truc mo hinh
+T00680,tu_hoi,giai_thich_khai_niem,Hoi khai niem gioi han thu ba
+T01731,tu_hoi,giai_thich_khai_niem,Hoi so sanh bon bac tu chu
+T00433,coc_loc,ngoai_hoc_tap,Mot tu ngan khong co noi dung hoc
+T00395,ngoai_bai,ngoai_hoc_tap,Treu dua ve tinh cach tro giang
+T02137,tu_hoi,giai_thich_khai_niem,Hoi ve cac tieu chi phu hop
+T00665,tu_hoi,giai_thich_khai_niem,Hoi dinh nghia mot kien truc mang
+T00231,ngoai_bai,ngoai_hoc_tap,Noi phiem xin nghi hoc de di choi
+T01442,bam_nut,giai_bai_lab,Bam nut hoi ly do chon sai
+T00882,tu_hoi,giai_thich_khai_niem,Hoi nguyen ly AI bo sot phan giua
+T01890,dap_ngan,giai_bai_lab,Gui dap an khong kem ly do
+T02128,tu_hoi,khac,Xin them nguon hoc lieu ben ngoai
+T01108,dap_ngan,khac,Tra loi ngan ve hau qua vong lap
+T01373,bam_nut,giai_thich_khai_niem,Bam nut hoi han che kien truc cu
+T00218,tu_hoi,khac,Xin cau hoi de tu kiem tra
+T00255,ngoai_bai,ngoai_hoc_tap,Trả lời đùa cợt né tránh câu hỏi
+T00106,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa khái niệm mới
+T01679,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa và nguyên lý
+T00317,ngoai_bai,ngoai_hoc_tap,Hỏi chuyện phiếm ngoài nội dung học
+T01388,tu_hoi,giai_thich_khai_niem,Tự hỏi so sánh hai khái niệm
+T00939,tu_hoi,tom_tat_dinh_huong,Hỏi lại ý chính rút ra từ bài
+T00241,tu_hoi,khac,Hỏi thông tin bài học ngày trước
+T01265,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm
+T01340,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai
+T00107,tu_hoi,ap_dung_thuc_te,Hỏi cách xử lý tình huống thực tế
+T00246,ngoai_bai,ngoai_hoc_tap,Hỏi chuyện phiếm ngoài nội dung học
+T00968,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai
+T01918,tu_hoi,giai_thich_khai_niem,Nêu thắc mắc về cơ chế mô hình
+T00364,ngoai_bai,ngoai_hoc_tap,Phàn nàn trợ giảng không hỏi bài
+T00949,bam_nut,ap_dung_thuc_te,Bấm nút hỏi điều kiện áp dụng
+T01506,bam_nut,giai_thich_khai_niem,Bấm nút hỏi so sánh khái niệm
+T00109,ngoai_bai,ngoai_hoc_tap,Hỏi mẹo chung ngoài nội dung bài
+T00409,coc_loc,ngoai_hoc_tap,Phản hồi ngắn không chứa nội dung học
+T01488,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa khái niệm mới
+T00164,hoi_sau,ap_dung_thuc_te,Hỏi tiếp cách làm theo tình huống
+T02013,hoi_sau,giai_thich_khai_niem,Xin ví dụ khác cho ý trước
+T00474,tu_hoi,giai_thich_khai_niem,Tự hỏi về khả năng của khái niệm
+T02158,tu_hoi,giai_thich_khai_niem,Tự hỏi cơ chế và nguyên lý
+T01333,ngoai_bai,ngoai_hoc_tap,Hỏi tính năng hệ thống ngoài bài học
+T00955,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai
+T01420,dap_ngan,thao_luan_cung_ai,Trả lời ngắn chưa rõ khi thảo luận
+T01358,coc_loc,giai_bai_lab,Báo chưa hiểu rất ngắn gọn
+T00259,tu_hoi,khac,Hỏi lý do một chi tiết chưa rõ
+T00814,hoi_sau,giai_thich_khai_niem,Hỏi nối tiếp để xác nhận khái niệm
+T00567,coc_loc,ngoai_hoc_tap,Thán từ ngắn không có nội dung học
+T01761,dap_ngan,khac,Xác nhận ngắn gọn sau lượt hỏi trước
+T02120,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa khái niệm mới
+T00849,ngoai_bai,ngoai_hoc_tap,Đùa cợt hỏi mẹo không cần học
+T01965,ngoai_bai,ngoai_hoc_tap,Hỏi kiến thức phổ thông ngoài bài
+T01480,bam_nut,giai_thich_khai_niem,Bấm nút hỏi so sánh khái niệm
+T00294,ngoai_bai,ngoai_hoc_tap,Xúc phạm đuổi trợ giảng trong thảo luận
+T01371,tu_hoi,giai_bai_lab,Hỏi cơ chế khi đang làm bài tập
+T00044,neu_y_rieng,thao_luan_cung_ai,Nêu quan điểm và lý giải cơ chế
+T01554,bam_nut,giai_thich_khai_niem,Bấm nút hỏi so sánh khái niệm
+T00160,ngoai_bai,ngoai_hoc_tap,Trò chuyện đùa cợt với trợ giảng
+T01167,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai
+T01095,dap_ngan,thao_luan_cung_ai,Xác nhận ngắn lại ý bạn học hỏi
+T01367,tu_hoi,giai_thich_khai_niem,Tự hỏi cơ chế xử lý dữ liệu
+T01577,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai
+T01094,hoi_sau,giai_thich_khai_niem,Hỏi tiếp cơ chế chọn công cụ
+T00356,ngoai_bai,ngoai_hoc_tap,Hỏi danh tính trợ giảng trên hệ thống
+T02063,tu_hoi,giai_thich_khai_niem,Tự hỏi công thức tính trong bài
+T01168,tu_hoi,tom_tat_dinh_huong,Yêu cầu tóm tắt nội dung phần học
+T00807,dap_ngan,giai_bai_lab,Trả lời ngắn cho bài tập trước
+T01350,coc_loc,ngoai_hoc_tap,Nhắn hai chữ không liên quan bài
+T00781,dap_ngan,thao_luan_cung_ai,Nêu đáp án ngắn không kèm lý do
+T01285,hoi_sau,giai_bai_lab,Làm rõ câu hỏi trước về bài tập
+T00708,tu_hoi,giai_thich_khai_niem,Tự hỏi so sánh hai khái niệm
+T01997,tu_hoi,giai_thich_khai_niem,Hỏi cách tính chỉ số từ ví dụ
+T02116,coc_loc,ngoai_hoc_tap,Chỉ gửi dấu câu không rõ nội dung
+T00704,ngoai_bai,ngoai_hoc_tap,Thử vượt giới hạn hệ thống ngoài bài
+T01103,dap_ngan,thao_luan_cung_ai,Nêu nhận định ngắn không kèm lý do
+T01416,tu_hoi,giai_thich_khai_niem,Tự hỏi nguyên lý kỹ thuật trong bài
+T00594,coc_loc,ngoai_hoc_tap,Gõ ký tự ngẫu nhiên không nội dung
+T00348,neu_y_rieng,thao_luan_cung_ai,Nêu giải thích riêng có kèm lý do
+T02007,neu_y_rieng,giai_thich_khai_niem,Vừa hỏi khái niệm vừa nêu ví dụ
+T01370,tu_hoi,giai_thich_khai_niem,Tự hỏi phân loại khái niệm bài học
+T01264,bam_nut,giai_thich_khai_niem,Bấm nút hỏi định nghĩa và nguyên lý
+T00798,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa khái niệm mới
+T01453,bam_nut,ap_dung_thuc_te,Bấm nút hỏi điều kiện áp dụng
+T01003,neu_y_rieng,thao_luan_cung_ai,Trả lời câu hỏi thảo luận có lý do
+T02108,hoi_sau,giai_bai_lab,Hỏi tiếp vị trí giảng bài liên quan
+T00553,tu_hoi,giai_thich_khai_niem,Chuyển sang hỏi cơ chế khái niệm mới
+T01440,dap_ngan,thao_luan_cung_ai,Trả lời ngắn không nêu ví dụ
+T01100,hoi_sau,giai_thich_khai_niem,Xin ví dụ minh họa cho ý trước
+T01903,tu_hoi,giai_bai_lab,Hỏi khái niệm khi đang làm bài tập
+T00315,coc_loc,ngoai_hoc_tap,Giục trả lời không có nội dung học
+T02067,hoi_sau,giai_thich_khai_niem,Hỏi tiếp cách tính đại lượng liên quan
+T01627,bam_nut,giai_thich_khai_niem,Bấm nút hỏi định nghĩa khái niệm
+T00698,tu_hoi,tom_tat_dinh_huong,Yêu cầu tóm tắt lại phần bài học
+T01148,ngoai_bai,ngoai_hoc_tap,Hỏi về máy chủ ngoài nội dung bài
+T01128,bam_nut,giai_thich_khai_niem,Bấm nút hỏi cơ chế biểu diễn
+T01081,hoi_sau,giai_thich_khai_niem,Hỏi tiếp tình huống vòng lặp không dừng
+T00858,ngoai_bai,ngoai_hoc_tap,Hỏi gợi ý đi chơi ngoài bài học
+T00116,tu_hoi,tom_tat_dinh_huong,Yêu cầu tổng hợp kiến thức cả bài
+T00597,dap_ngan,thao_luan_cung_ai,Trả lời ngắn nhắc lại tiêu chí bài
+T00568,ngoai_bai,ngoai_hoc_tap,Yêu cầu hỏi lại chưa trả lời
+T02127,tu_hoi,khac,Yêu cầu tìm thêm tài liệu bên ngoài
+T02100,tu_hoi,giai_thich_khai_niem,Tự hỏi xác nhận công dụng khái niệm
+T00399,tu_hoi,giai_thich_khai_niem,Chuyển sang hỏi cơ chế khái niệm mới
+T00267,coc_loc,ngoai_hoc_tap,Lời chào ngắn không nội dung học
+T00288,tu_hoi,tom_tat_dinh_huong,Hỏi lại nội dung tổng quan bài học
+T01351,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai
+T01780,tu_hoi,tom_tat_dinh_huong,Yêu cầu tóm tắt phần bài học
+T01729,dap_ngan,thao_luan_cung_ai,Trả lời ngắn gọn câu hỏi thảo luận
+T00344,tu_hoi,tom_tat_dinh_huong,Yêu cầu tóm tắt nội dung bài học
+T01262,bam_nut,giai_thich_khai_niem,Bấm nút hỏi định nghĩa và cách dùng
+T02156,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa khái niệm mới
+T02004,tu_hoi,tom_tat_dinh_huong,Hỏi định hướng nội dung buổi tiếp theo
+T00812,hoi_sau,giai_thich_khai_niem,Xin ví dụ minh họa cho ý trước
+T00947,neu_y_rieng,thao_luan_cung_ai,Giải thích tiếp cơ chế khi thảo luận
+T00822,bam_nut,giai_thich_khai_niem,Bấm nút hỏi cơ chế giảm chi phí
+T01884,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa một khái niệm
+T01921,coc_loc,ngoai_hoc_tap,Lời chào ngắn không nội dung học
+T02163,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa và nguyên lý
+T01606,tu_hoi,khac,Hỏi sự cố mất tiếng khi xem bài
+T01455,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm bài giảng
+T00226,ngoai_bai,ngoai_hoc_tap,Nói đùa cợt ngoài nội dung học
+T00159,tu_hoi,ap_dung_thuc_te,Tự hỏi cách sử dụng kỹ thuật bài học
+T01407,tu_hoi,giai_thich_khai_niem,Tự hỏi nguyên lý viết câu lệnh hiệu quả
+T01068,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa thành phần cơ chế
+T01476,bam_nut,ap_dung_thuc_te,Bấm nút hỏi điều kiện áp dụng thực tế
+T01391,tu_hoi,tom_tat_dinh_huong,Hỏi tóm tắt nội dung chính buổi học
+T01348,ngoai_bai,ngoai_hoc_tap,Hỏi thông tin cá nhân ngoài bài học
+T00420,tu_hoi,ap_dung_thuc_te,Yêu cầu hướng dẫn viết tài liệu kỹ thuật
+T01589,bam_nut,ap_dung_thuc_te,Bấm nút hỏi cách áp dụng thực tế
+T00269,coc_loc,ngoai_hoc_tap,Lời chào ngắn không có nội dung
+T00759,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai câu
+T01690,tu_hoi,ap_dung_thuc_te,Tự hỏi quyết định áp dụng thực tế
+T01038,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai câu
+T01031,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai câu
+T01341,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm bài giảng
+T01958,hoi_sau,giai_thich_khai_niem,Hỏi nối tiếp về khái niệm liên quan
+T01438,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai câu
+T01018,tu_hoi,giai_thich_khai_niem,Tự hỏi cơ chế hoạt động của khái niệm
+T01191,bam_nut,ap_dung_thuc_te,Bấm nút hỏi điều kiện áp dụng thực tế
+T01147,coc_loc,ngoai_hoc_tap,Lời chào ngắn không có nội dung
+T01261,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm bài giảng
+T01631,tu_hoi,ap_dung_thuc_te,Tự hỏi cách áp dụng vào dự án thật
+T00960,dap_ngan,giai_thich_khai_niem,Nêu lại ý khái niệm không kèm lý do
+T01923,tu_hoi,giai_bai_lab,Hỏi danh sách các câu làm sai
+T01908,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai câu
+T02096,hoi_sau,giai_bai_lab,Hỏi tiếp lý do tính toán trong bài
+T00890,hoi_sau,giai_thich_khai_niem,Hỏi lại cho rõ khái niệm và áp dụng
+T01785,bam_nut,giai_thich_khai_niem,Bấm nút hỏi cơ chế và cách dùng
+T00920,tu_hoi,giai_bai_lab,Hỏi giải thích đề bài thực hành
+T01932,hoi_sau,giai_bai_lab,Hỏi tiếp chi tiết các câu làm sai
+T01666,tu_hoi,giai_thich_khai_niem,Tự hỏi phân loại khái niệm chỉ số
+T01766,neu_y_rieng,thao_luan_cung_ai,Trả lời bạn học AI kèm lý do
+T00108,coc_loc,ngoai_hoc_tap,Lời chào ngắn không có nội dung
+T01883,hoi_sau,giai_bai_lab,Hỏi tiếp nguồn gốc phép tính bài tập
+T01939,hoi_sau,giai_bai_lab,Hỏi tiếp lý do đáp án đúng
+T00017,ngoai_bai,ngoai_hoc_tap,Hỏi kiến thức ngoài phạm vi khóa học
+T00094,hoi_sau,tom_tat_dinh_huong,Yêu cầu tóm tắt bài giảng chi tiết hơn
+T01762,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng
+T01581,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm bài giảng
+T01853,tu_hoi,ap_dung_thuc_te,Tự hỏi điều kiện chọn loại mô hình
+T01151,ngoai_bai,ngoai_hoc_tap,Hỏi chuyện thời tiết ngoài bài học
+T01698,coc_loc,ngoai_hoc_tap,Phản hồi hai chữ không có nội dung
+T01387,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai câu
+T00238,ngoai_bai,ngoai_hoc_tap,Câu nói bâng quơ không để học
+T00111,hoi_sau,ap_dung_thuc_te,Hỏi tiếp ứng dụng thực tế của khái niệm
+T00555,tu_hoi,tom_tat_dinh_huong,Hỏi tổng quan nội dung bài giảng
+T00155,dap_ngan,khac,Phản hồi ngắn đính chính phạm vi hỏi
+T01149,ngoai_bai,ngoai_hoc_tap,Hỏi chuyện thời tiết ngoài bài học
+T00745,coc_loc,ngoai_hoc_tap,Lời chào ngắn không có nội dung
+T00863,neu_y_rieng,thao_luan_cung_ai,Đưa ví dụ riêng thảo luận cùng AI
+T01155,ngoai_bai,ngoai_hoc_tap,Nói phiếm về nhân vật trợ giảng AI
+T01382,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa hai khái niệm cơ bản
+T01546,coc_loc,ngoai_hoc_tap,Gõ một từ rời rạc thiếu ngữ cảnh
+T01657,tu_hoi,tom_tat_dinh_huong,Hỏi trọng tâm cần nắm sau bài học
+T00815,hoi_sau,giai_thich_khai_niem,Hỏi tiếp làm rõ khái niệm vừa nêu
+T00102,tu_hoi,tom_tat_dinh_huong,Yêu cầu tóm tắt nội dung bài học
+T02174,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm bài giảng
+T01774,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm bài giảng
+T02095,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai câu
+T01912,hoi_sau,giai_bai_lab,Hỏi tiếp khái niệm trong bài đang làm
+T01435,dap_ngan,thao_luan_cung_ai,Trả lời ngắn câu hỏi thảo luận của AI
+T01786,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm bài giảng
+T00219,dap_ngan,khac,Phản hồi ngắn làm rõ yêu cầu học
+T02033,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa khái niệm bài học
+T01875,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích kiến thức bài giảng
+T00126,hoi_sau,ap_dung_thuc_te,Xin gợi ý tiếp nối thắc mắc trước
+T00919,hoi_sau,giai_thich_khai_niem,Hỏi sâu hơn về cơ chế ghi nhớ
+T01526,bam_nut,tom_tat_dinh_huong,Chép nguyên nội dung tóm tắt không thêm ý
+T00020,tu_hoi,tom_tat_dinh_huong,Yêu cầu xem tổng quan nội dung video
+T00679,dap_ngan,thao_luan_cung_ai,Trả lời phủ định ngắn câu hỏi thảo luận
+T02003,hoi_sau,tom_tat_dinh_huong,Hỏi tiếp tóm tắt chi tiết từng phần
+T00778,neu_y_rieng,thao_luan_cung_ai,Đưa ví dụ và giải thích thảo luận AI
+T00222,coc_loc,ngoai_hoc_tap,Lời chào ngắn không có nội dung
+T00271,hoi_sau,giai_thich_khai_niem,Hỏi tiếp về mục kiến thức chưa thấy
+T01583,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích khái niệm bài giảng
+T01330,neu_y_rieng,thao_luan_cung_ai,Giải thích cơ chế so sánh thảo luận AI
+T01704,bam_nut,giai_thich_khai_niem,Bấm nút hỏi giải thích đoạn bài giảng
+T02072,tu_hoi,tom_tat_dinh_huong,Hỏi tìm đoạn nội dung trong bài giảng
+T00163,ngoai_bai,ngoai_hoc_tap,Thử thao túng trợ giảng bỏ qua quy tắc
+T01988,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa và ví dụ khái niệm
+T02160,tu_hoi,giai_thich_khai_niem,Tự hỏi so sánh các khái niệm tham số
+T02134,tu_hoi,giai_thich_khai_niem,Tự hỏi nội dung các tiêu chí khái niệm
+T00428,tu_hoi,ap_dung_thuc_te,Hỏi mới về cách thiết kế sản phẩm
+T00411,coc_loc,khac,Nhắn ngắn gọn yêu cầu tiếp tục giải thích
+T01739,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai câu
+T01728,hoi_sau,giai_bai_lab,Xin ví dụ minh họa tiếp cho bài
+T01994,hoi_sau,giai_thich_khai_niem,Nêu tiếp khái niệm còn chưa hiểu
+T00887,hoi_sau,giai_thich_khai_niem,Hỏi sâu hơn nhược điểm hai phương pháp
+T00984,dap_ngan,ap_dung_thuc_te,Nêu ngắn gọn giải pháp xử lý lỗi
+T01507,bam_nut,ap_dung_thuc_te,Bấm nút hỏi điều kiện dùng tham số
+T01259,bam_nut,giai_bai_lab,Bấm nút hỏi lý do chọn sai câu
+T02141,tu_hoi,khac,Nhờ hỗ trợ soạn câu hỏi cho giảng viên
+T00771,tu_hoi,giai_thich_khai_niem,Tự hỏi xu hướng và bản chất kỹ thuật
+T01989,hoi_sau,giai_thich_khai_niem,Hỏi tiếp ví dụ và phân tích cấu trúc
+T01303,tu_hoi,giai_thich_khai_niem,Tự hỏi định nghĩa khái niệm mới
+T00135,ngoai_bai,ngoai_hoc_tap,Tiếp tục yêu cầu vượt quy tắc lấy đáp án
+T00684,neu_y_rieng,thao_luan_cung_ai,Trả lời bạn học AI kèm lập luận
+T01071,tu_hoi,giai_thich_khai_niem,Tự hỏi so sánh hai khái niệm bài học
