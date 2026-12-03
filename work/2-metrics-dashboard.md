@@ -122,7 +122,15 @@
 - **Trợ giảng AI (`Biểu đồ 2 — Scatter vị trí hỏi`):** Lượng chat dồn cực mạnh vào **5 ngày học đầu** (riêng Day 1: 496 tin, Day 4: 208 tin, Day 3: 176 tin) và tập trung dày đặc ở **6–10 phút đầu** của video. Tin bấm nút tự điền chiếm **25,6%** tổng số tin, xen lẫn đều ở các ngày học đầu.
 - **Sổ hiểu bài (`Biểu đồ 3 — Phễu hàng ngày 17/11–30/11`):** Trước 27/11 chỉ lác đác 4–10 người mở/ngày và 0–4 người viết. Đỉnh đột biến rơi vào **27/11** (**45 mở → 9 viết → 7 sửa ≥2 lần**). Tuy tỷ lệ chuyển đổi từ Mở → Viết rất thấp (**22,1%** = 25/113), nhưng một khi đã chịu viết thì có tới **64,0% (16/25)** quay lại sửa bài sau nhận xét của Snoop.
 
-### C. Phân nhóm người dùng *(điền ở Chặng 4)*
+### C. Phân nhóm người dùng *(cập nhật từ Chặng 4 · `n = 589` HV hoạt động 06/10–30/11)*
+
+| Nhóm | Định nghĩa | Số người (%) | W1 Retention | Video (cặp ≥80% · TB/người) | Trợ giảng AI (% tự hỏi · % nút bấm · % tổng reply AI) | Sổ hiểu bài *(từ 17/11)* |
+|---|---|---:|---:|---|---|---|
+| **Ghé qua** | `≤ 2 ngày` & `≤ 1 video ≥80%` | **283 (48,0%)** | **3,8%** *(9/237)* | **1,7%** (16/926) · 0,1/người | 16,3% tự hỏi · 7,7% nút bấm · 1,2% reply AI | Viết: **5,4%** *(4/74)* |
+| **Học đều** | Không phải Pro & (`≥ 3 ngày` hoặc `≥ 2 video`) | **262 (44,5%)** | **54,2%** *(137/253)* | **46,7%** (1.388/2.972) · 5,3/người | 32,8% tự hỏi · **50,2% nút bấm** · 17,4% reply AI | Viết: **7,0%** *(14/201)* |
+| **Học chủ động (Pro)** | `≥ 4 ngày` & `≥ 2 video` & (`≥ 5 tin tự viết` hoặc `≥ 2 ý Sổ`) | **44 (7,5%)** | **75,0%** *(33/44)* | **66,9%** (691/1.033) · 15,7/người | 97,7% tự hỏi · 24,5% nút bấm · **81,4% reply AI** | Viết: **17,9%** *(7/39)* |
+
+- **Điểm chính:** 7,5% người hoạt động (44 Pro users — đã kiểm 100% lớp thật) tạo ra **56,2%** tin tự viết AI, **81,4%** lượt tự trả lời bạn học AI và **56,4%** số ý Sổ hiểu bài. Tuy nhiên, đọc sâu 4 pro user (172 tin gắn Bộ nhãn A) cho thấy **3/4 người sâu thật** (30,9% Mức 3–4, 0% Mức 0) nhưng **1/4 người (`HV2F457E`) chỉ nhắn nhiều** (44,9% Mức 0). Chi tiết xem [4-segments.md](4-segments.md).
 
 ### Ba insight
 

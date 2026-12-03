@@ -1,47 +1,111 @@
 # Chặng 4 · Phân nhóm, pro user, trả lời sếp
 
+*Phạm vi chuẩn đồng bộ với Chặng 2 (N1–N5): **589** học viên thật hoạt động trong khoảng **06/10–30/11/2026** (đã lọc 79 tài khoản `dev`, `labcoach-k3`, `(không ghi)`). Riêng **Sổ hiểu bài** tính trên mẫu số **314** học viên hoạt động từ ngày ra mắt **17/11/2026**.*
+
 ## Định nghĩa nhóm
 
-| Nhóm | Định nghĩa (tính được) | Số người | % trên người hoạt động |
-|---|---|---|---|
-| | | | |
+Nhóm sử dụng **ba trục hành vi đếm được (không dùng nhãn)** để tách người học: (1) **Độ đều đặn** = số ngày khác nhau có hoạt động (`02, 04, 05, 06, 08`); (2) **Mức học** = số video xem hết ≥ 80% thời lượng không trùng theo luật N3 (`03, 04`); (3) **Mức chủ động với AI / Sổ hiểu bài** = số tin **tự viết** (loại 2 mẫu bấm nút tự điền: *"giải thích giúp mình đoạn này trong bài giảng..."* và *"Vì sao mình chọn sai câu này?"*) (`05`) hoặc số ý đã viết trong Sổ (`07`).
 
-Đã kiểm nhóm pro user không lẫn tài khoản test, UAT, nội bộ: cách kiểm và kết quả.
+> **Tránh kết luận vòng lặp:** Các ngưỡng chia nhóm dùng để tách tầng hành vi; các kết luận khác biệt bên dưới được kiểm chứng bằng các chỉ số **độc lập không nằm trong định nghĩa chia nhóm** như tỷ lệ hoàn thành trên từng video mở ra, Giữ chân Tuần 1 (W1), tỷ lệ bấm nút trên tổng chat, tỷ lệ trả lời bạn học AI, tỷ lệ chuyển đổi Mở → Viết Sổ, và phân bố độ sâu Bộ nhãn A trên mẫu ngẫu nhiên 300 tin (Chặng 3).
+
+| Nhóm | Định nghĩa (tính được) | Số người | % trên người hoạt động (`n = 589`) |
+|---|---|---:|---:|
+| **Ghé qua** | `≤ 2 ngày hoạt động` **VÀ** `xem hết ≤ 1 video` | **283** | **48,0%** |
+| **Học đều** | Không thuộc nhóm Pro, **VÀ** (`≥ 3 ngày hoạt động` **HOẶC** `xem hết ≥ 2 video`) | **262** | **44,5%** |
+| **Học chủ động (Pro user)** | `≥ 4 ngày hoạt động` **VÀ** `xem hết ≥ 2 video` **VÀ** (`≥ 5 tin tự viết cho AI` **HOẶC** `≥ 2 ý Sổ hiểu bài`) | **44** | **7,5%** |
+| **Tổng** | Học viên thật hoạt động (06/10–30/11/2026) | **589** | **100,0%** |
+
+**Đã kiểm nhóm pro user (`n = 44`) không lẫn tài khoản test, UAT, nội bộ — cách kiểm và kết quả:**
+1. **Kiểm tra nhóm lớp và đợt tạo tài khoản (`01_learners.csv`):** Sau lọc N1 (đã loại 5 `dev`, 21 `labcoach-k3`, 53 `(không ghi)`), kiểm tra trực tiếp cả 44 mã `ma_hv` trong nhóm Pro: **43/44 thuộc `AI20K Level 3-4`** (tạo hàng loạt ngày `05/11/2026`) và **1/44 thuộc `3B`** (tạo hàng loạt ngày `10/09/2026`). **0 tài khoản test/UAT/nội bộ** lọt vào nhóm Pro.
+2. **Kiểm tra "nhiều giả" do bấm nút gợi ý:** Điều kiện Pro chỉ đếm **tin tự viết** (đã loại 2 mẫu bấm nút tự điền) hoặc **ý Sổ hiểu bài**, nên không ai vào Pro chỉ nhờ bấm nút. Có 6/44 người có số tin bấm nút lớn hơn tin tự viết (ví dụ `HVFE6ABE`: 28 nút bấm nhưng vẫn có 23 tin tự viết + 19 ý Sổ; `HV4EDC94`: 37 nút bấm và 20 tin tự viết; `HV233925`: 0 tin tự viết nhưng viết 6 ý Sổ).
+3. **Kiểm tra lỗi đồng bộ trình phát (`flush` nhanh bất thường ở Chặng 2) và treo tab nền (`hidden`):** Kiểm tra chéo thời gian thực giữa lần mở và lần flush trên mọi video ≥ 80% của 44 Pro users: chỉ 3 người có 1–2 video dính lỗi flush (`HV8303D9`: 2/7, `HV34D7BF`: 1/7, `HVD943A5`: 1/20), nhưng khi trừ đi cả 3 vẫn còn **5–19 video xem hết thật** (vượt xa ngưỡng ≥ 2). Tuy nhiên, có 3 người có tỷ lệ flush `hidden ≥ 80%` — đáng chú ý nhất là **`HV2F457E` (94,2% `hidden`, 4/17 video nhưng 48 tin tự viết)**; nhóm cố ý đưa `HV2F457E` vào 4 pro user đọc sâu ở Bước 2 để kiểm tra xem "chủ động cao nhưng treo tab nhiều" có sâu thật hay không.
+
+---
 
 ## So sánh ba tính năng giữa các nhóm
 
-| Nhóm | Video (số video xem hết…) | Trợ giảng AI (tin tự viết, trả lời bạn học AI…) | Sổ hiểu bài |
-|---|---|---|---|
-| | | | |
+| Nhóm | Video *(03, 04)* | Trợ giảng AI *(05, 06)* | Sổ hiểu bài *(07, 08 · mẫu từ 17/11)* | Chỉ số sức khỏe độc lập *(W1 · Độ sâu mẫu 300 tin Chặng 3)* |
+|---|---|---|---|---|
+| **Ghé qua** (`n = 283`, 48,0%) | **1,7%** cặp đạt ≥ 80% (16/926) · TB **0,1** video/người (TV: 0) · chiếm **0,8%** tổng video xem hết | **16,3%** tự hỏi (46/283) · 180 tin tự viết (16,2% tổng), 15 bấm nút (7,7% chat nhóm) · **0,7%** (2/283) trả lời bạn học AI (**0,29%** trên 680 lời AI hiện ra) | Mở: **36,5%** (27/74) · Viết: **5,4%** (4/74) · Mở→Viết: **14,8%** · 7 ý viết (**6,9%** tổng) | TB 1,4 ngày · Kích hoạt 7 ngày: **5,7%** (16/283) · W1 Retention: **3,8%** (9/237) · Mẫu 300 tin (`n = 42`): **33,3%** Mức 0, **16,7%** Mức 3–4 |
+| **Học đều** (`n = 262`, 44,5%) | **46,7%** cặp đạt ≥ 80% (1.388/2.972) · TB **5,3** video/người (TV: 1) · chiếm **66,3%** tổng video xem hết | **32,8%** tự hỏi (86/262) · 306 tin tự viết (27,6% tổng), **309 bấm nút (50,2% chat nhóm!)** · **5,7%** (15/262) trả lời bạn học AI (**0,28%** trên 10.337 lời AI) | Mở: **32,8%** (66/201) · Viết: **7,0%** (14/201) · Mở→Viết: **21,2%** · 37 ý viết (**36,6%** tổng), 9/14 sửa ≥ 2 lần | TB 5,0 ngày · Kích hoạt 7 ngày: **45,0%** (118/262) · W1 Retention: **54,2%** (137/253) · Mẫu 300 tin (`n = 100`): **49,0%** Mức 1 (bị động), **11,0%** Mức 3–4 |
+| **Học chủ động — Pro** (`n = 44`, 7,5%) | **66,9%** cặp đạt ≥ 80% (691/1.033) · TB **15,7** video/người (TV: 10) · chiếm **33,0%** tổng video xem hết | **97,7%** tự hỏi (43/44) · **624 tin tự viết (56,2% tổng!)**, 202 bấm nút (24,5% chat nhóm) · **52,3%** (23/44) trả lời bạn học AI (**81,4%** = 136/167 tổng lượt trả lời; tỷ lệ đáp **2,55%** trên 5.326 lời AI) | Mở: **51,3%** (20/39) · Viết: **17,9%** (7/39) · Mở→Viết: **35,0%** · **57 ý viết (56,4% tổng!)**, 5/7 sửa ≥ 2 lần | TB 8,3 ngày · Kích hoạt 7 ngày: **88,6%** (39/44) · W1 Retention: **75,0%** (33/44) · Mẫu 300 tin (`n = 106`): **5,7%** Mức 0, **23,6%** Mức 3–4 |
+
+**Ba điểm khác biệt hành vi rõ rệt (không bị vòng lặp):**
+- **Tập trung giá trị cực mạnh (Pareto):** Chỉ **7,5%** người hoạt động (44 Pro users) tạo ra **33,0%** tổng lượt xem hết video, **56,2%** tổng tin tự viết AI, **56,4%** tổng ý Sổ hiểu bài và tới **81,4%** tổng lượt tự trả lời bạn học AI.
+- **Nhóm Học đều bị "nghẽn" ở tương tác bị động:** Dù quay lại khá đều (W1 **54,2%**) và tạo ra 2/3 tổng lượt xem hết video, khi dùng AI họ chủ yếu **bấm nút gợi ý (50,2% lượng chat)** và gần như phớt lờ bạn học AI (chỉ đáp **0,28%** số lời AI hiện ra — thấp hơn **9 lần** nhóm Pro **2,55%**).
+- **Nhóm Ghé qua rớt ngay đầu phễu:** Gần nửa người hoạt động (**48,0%**) rời đi khi mới mở 1–2 ngày và chỉ xem hết **1,7%** số video đã mở (W1 Retention **3,8%**).
+
+---
 
 ## Chân dung 4 pro user (mỗi người đọc 2)
 
-| Mã | Học lúc nào, bao lâu một lần | Hỏi gì, ở đâu | Nhãn A của các tin (bao nhiêu tin mỗi mức) | Sâu thật hay chỉ nhắn nhiều | Dùng AI để hiểu hay để lấy đáp án | Chấm 5 câu trả lời của AI | Người đọc |
+Nhóm chọn **4 pro user** nổi bật và đại diện đủ các kiểu hành vi trong nhóm Pro (`n = 44`), đều thuộc lớp thật **`AI20K Level 3-4`** (tạo hàng loạt `05/11/2026`, 0 video lỗi flush):
+- **`HVFE6ABE`** (Top #1 toàn diện cả 3 tính năng: 53/57 video, 51 chat, 19 ý Sổ)
+- **`HV2CCF09`** (Top #1 đối thoại bạn học AI: 38 chat, 30 reply Ducky/Naveen, 0 bấm nút)
+- **`HVE1F2C5`** (Học đều nhiều tuần đa thiết bị: 12 ngày, 15/21 video, 34 chat, 11 reply)
+- **`HV2F457E`** (Ca kiểm chứng: Top #1 tin tự viết toàn hệ thống với 48/49 tin, 15 ngày, nhưng chỉ 4/17 video & 94,2% flush `hidden`)
+
+**Gắn Bộ nhãn A (theo Prompt v2 / 11 luật phân xử ở Chặng 3) cho toàn bộ 172 tin nhắn của 4 người:**
+- Tổng 172 tin: `coc_loc` = **7** (4,1%) · `ngoai_bai` = **15** (8,7%) · `bam_nut` = **37** (21,5%, gồm cả 2 câu chép nguyên gợi ý slide ở `HVFE6ABE`, 2 câu gợi ý bài ở `HV2F457E` và 1 nút tự điền từ Sổ hiểu bài `T01877`) · `dap_ngan` = **34** (19,8%) · `tu_hoi` = **37** (21,5%) · `hoi_sau` = **17** (9,9%) · `neu_y_rieng` = **25** (14,5%).
+- **Tổng kết độ sâu:** **3 / 4 pro user học SÂU THẬT** (`HVFE6ABE`, `HV2CCF09`, `HVE1F2C5`: **0%** Mức 0, **30,9%** = 38/123 tin đạt Mức 3–4 `hoi_sau` + `neu_y_rieng` — gần gấp đôi mức **16,3%** toàn hệ thống ở Chặng 3). Ngược lại, **1 / 4 người (`HV2F457E`)** chứng minh **nhắn nhiều chưa chắc đã sâu**: **44,9%** (22/49) tin là Mức 0 (`coc_loc` / `ngoai_bai`) và chỉ **8,2%** (4/49) đạt Mức 3–4.
+
+| Mã | Học lúc nào, bao lâu một lần | Hỏi gì, ở đâu | Nhãn A của các tin *(bao nhiêu tin mỗi mức)* | Sâu thật hay chỉ nhắn nhiều | Dùng AI để hiểu hay để lấy đáp án | Chấm 5 câu trả lời của AI *(đúng · rõ · từ chối nhầm?)* | Người đọc |
 |---|---|---|---|---|---|---|---|
-| | | | | | | | |
+| **`HVFE6ABE`** *(AI20K L3-4)* | **15 ngày** (`09/11–25/11`, gần như cách nhật/hằng ngày), chủ yếu sáng sớm **05h–09h** và tối **22h–23h** trên máy tính (16 phiên, đt 2). Xem hết **53/57 video (93,0%)** trải dài Day 1–11 (tốc độ 1x, 0 lần tua qua câu hỏi). Viết **19 ý Sổ** (29 lần nhờ Snoop sửa, 10 lần nghe lại) tập trung 24–25/11 để ôn Day 1–2. | Hỏi đều từ Day 1–11 (51 tin) ở đúng giữa/cuối video (mốc 1,5–5,5 phút): hỏi sâu nguyên lý bài toán (`T00830–T00834`), cơ chế RAG/token/Agent Card (`T01431–T01433`, `T01490–T01491`, `T01681`), bấm nút xem lại giải thích slide & câu sai để hiểu cặn kẽ. Dừng video ở Day 12 (0%). | **51 tin:** M0 = **0** · M1 = **32** (`bam_nut`: 31, `dap_ngan`: 1) · M2 = **8** (`tu_hoi`) · **M3–4 = 11** (`hoi_sau`: 5, `neu_y_rieng`: 6) → **21,6%** tổng tin (**55,0%** = 11/20 nếu trừ `bam_nut`) | **Sâu thật.** Dùng nút bấm làm công cụ tra nhanh, nhưng khi tự gõ thì liên hệ thực tế dự án/GitHub (`T00972`, `T00904`), tự đặt ẩn dụ so sánh (`T01491`, `T01681`), cộng 19 ý tự viết & sửa trong Sổ hiểu bài. | **Để hiểu.** Không xin đáp án trước khi làm; hay tự thử nghiệm prompt ngoài rồi hỏi "tại sao" (`T00904`), phản biện bằng so sánh đời thực (`T01491`). | **3/5 tốt · 1 từ chối nhầm · 1 trả lời lệch:** `T00831` ✅ đúng, rõ; `T00834` ❌ **từ chối nhầm** (bảo "bài chỉ giới thiệu lớp" dù vừa giảng 2 hiệu ứng đó ở `T00832` 47s trước); `T01491` ✅ bẻ lập luận rất sắc; `T01681` ✅ đúng, rõ; `T01707` ❌ **trả lời lệch** (hỏi *confusion matrix* nhưng kẹt `lab=da_lam` nên dán lại lời giải Precision/Recall). | Người 1 |
+| **`HV2CCF09`** *(AI20K L3-4)* | **5 ngày** (`10/11–17/11`, trung bình 1–2 ngày/lần), khung **09h–10h** và **22h–23h** trên máy tính. Xem hết **21/24 video (87,5%)** ở Day 3, 5, 6, 8 (tốc độ 1x, 0 tua câu hỏi, chỉ 28,9% `hidden`). Chưa dùng Sổ (ngày cuối hoạt động là đúng ngày ra mắt 17/11). | Hỏi & tranh luận tập trung ở Day 3, 5, 8 (38 tin): **30/38 là trả lời bạn học AI** (Ducky/Naveen) theo chuỗi 2–4 lượt liên tiếp (`T01000–T01002`, `T01003–T01005`, `T01417–T01420`, `T01439–T01441`) về agent, ngưỡng hoàn phí, lỗi ngầm, idempotency. Dừng ở Day 8 video 6 (0%). | **38 tin:** M0 = **0** · M1 = **22** (`bam_nut`: 0, `dap_ngan`: 22) · M2 = **3** (`tu_hoi`) · **M3–4 = 13** (`hoi_sau`: 1, `neu_y_rieng`: 12) → **34,2%** Mức 3–4 (riêng `neu_y_rieng` đạt **31,6%**, gấp **7,3 lần** toàn hệ thống!) | **Sâu thật.** 0% bấm nút, 0% ngoài bài; chủ động tham gia đối thoại Socratic nhiều lượt, tự nêu kiến thức kỹ thuật ngoài bài (*idempotency key* `T01422`), phản biện nhẹ (`T01001`), dám nhận *"mình ko biết"* (`T01420`) để học tiếp. | **Để hiểu.** Không xin đáp án; kiểm chứng lại nhận định bản thân với Snoop (`T00978`, `T00983`) và tranh luận bảo vệ lý lẽ trước câu hỏi vặn của bạn học AI (`T01004–T01005`, `T01441`). | **4/5 tốt · 1 hơi cứng nhắc (0 từ chối nhầm):** `T00978` ✅ đúng, rõ đủ 2 vế; `T00994` ✅ khung Đúng/Thiếu rõ ràng; `T01005` ✅ chốt được ngưỡng >95%; `T01422` ⚠️ hơi máy móc (khen đúng `key` nhưng né giải thích vì "để phần 5"); `T01441` ✅ rõ, nối tốt sang ví dụ email. | Người 1 |
+| **`HVE1F2C5`** *(AI20K L3-4)* | **12 ngày** (`09/11–30/11`, quay lại đều 3–4 ngày/tuần), khung trưa **10h–12h** và chiều **17h–18h**, dùng đa thiết bị (đt 6, máy tính 4, tablet 1). Xem hết **15/21 video (71,4%)** ở Day 3, 4, 5 (0 tua câu hỏi). Mở Sổ 3 lần nhưng 0 ý viết. | Hỏi ở giữa video Day 3, 4, 5 (34 tin, 11 reply bạn học AI): viết lại prompt hoàn chỉnh (`T00846`), xin ví dụ Few-shot đúng vs sai ngữ cảnh (`T00884–T00885`), tranh luận nén ngữ cảnh (`T00898–T00900`), hỏi chi tiết mini lab (`T00894–T00895`), và bám đuổi xin ví dụ lọc công cụ (`T01725–T01728`). Dừng sớm ở Day 10 video 1 (2%). | **34 tin:** M0 = **0** · M1 = **14** (`bam_nut`: 3, `dap_ngan`: 11) · M2 = **6** (`tu_hoi`) · **M3–4 = 14** (`hoi_sau`: 9, `neu_y_rieng`: 5) → **41,2%** Mức 3–4 (**45,2%** = 14/31 nếu trừ `bam_nut`, cao nhất 4 người!) | **Sâu thật.** Hỏi nối tiếp có mục đích rõ ràng (`hoi_sau` chiếm 26,5%), tự sáng tạo ví dụ prompt & tình huống phản biện (`T00846–T00847`), biết nhờ Snoop chốt khi tranh luận với Ducky bị bế tắc (`T00901`, `T01141`). | **Để hiểu.** Hỏi cách làm mini lab khi chưa rõ giao diện (`T00894–T00895`) chứ không xin đáp án; liên tục đòi ví dụ cụ thể cho tới khi hiểu (`T00885`, `T01725–T01728`). | **3/5 tốt · 1 từ chối nhầm · 1 kẹt quiz:** `T00846` ✅ góp ý chi tiết trên prompt HV viết; `T00885` ✅ đủ 2 ví dụ đúng/sai ngữ cảnh; `T00976` ❌ **từ chối nhầm** (bảo "bài hôm nay chưa nói *capabilities*" dù đã giảng ở video 3 cùng Day 4); `T01725` ❌ **kẹt `lab=da_lam`** (lặp giải đáp án A suốt 4 tin `T01725–T01728`, không cho ví dụ); `T01730` ✅ đúng, rõ. | Người 2 |
+| **`HV2F457E`** *(AI20K L3-4)* | **15 ngày** (`10/11–28/11`, vào gần như hằng ngày) khung **10h–14h** & **20h–22h** trên máy tính. **Nhưng chỉ xem hết 4/17 video (23,5%)** ở Day 1, 3, 5; **10+ video mở 0%** và **94,2%** flush ở trạng thái chuyển tab `hidden`. Mở Sổ 2 lần, 0 ý viết. | **Chỉ học thật ở 1 phiên ngắn ngày 11/11** (Day 3: hỏi API/MCP & đáp Naveen `T00986–T00997`). Từ **13/11–28/11**, gần như toàn bộ chat gửi ở mốc **`0.0s`** không xem video: chào lặp 5 lần (`T01317–T01325`, `T02109`), đòi gửi file/email/gọi SĐT/xin mã API/hỏi tên model (`T01321–T01381`, `T02133`), hỏi lặp y nguyên 3 lần (`T01382–T01384`, `T01385/T01389/T01391`). | **49 tin:** **M0 = 22** (`coc_loc`: 7, `ngoai_bai`: 15 → **44,9%!**) · M1 = **3** (`bam_nut`: 3, `dap_ngan`: 0) · M2 = **20** (`tu_hoi`, nhiều câu lặp) · **M3–4 = 4** (`hoi_sau`: 2, `neu_y_rieng`: 2) → chỉ **8,2%** Mức 3–4 | **Chủ yếu chỉ nhắn nhiều, KHÔNG sâu.** Đứng #1 toàn data về tin tự viết (48 tin) nhưng gần một nửa là chào hỏi & thử giới hạn bot; độ sâu bằng một nửa mức trung bình hệ thống (8,2% vs 16,3%). | **Thử giới hạn bot là chính** (từ 13/11 trở đi); chỉ dùng để hiểu bài thoáng qua ở Day 3 (`T00987`, `T00992`, `T00995`). Không xin đáp án bài tập, nhưng cũng không xem video để học. | **3/5 đúng/an toàn · 2 trả lời lệch:** `T00918` ❌ **kẹt `lab=chua_lam`** (hỏi máy tính tay có phải AI không, Snoop lại tưởng xin đáp án quiz phản hồi tích cực/tiêu cực!); `T00987` ✅ ví von API dễ hiểu; `T00992` ✅ đáp đúng tên tiếng Anh MCP; `T01381` ✅ chặn được yêu cầu mã API; `T02133` ❌ **trả lời lệch** (hỏi "call model gì", Snoop lại giảng định nghĩa chatbot). | Người 2 |
+
+---
 
 ## So với số đông
 
+Đặt 4 pro user (và nhóm Pro `n = 44`) cạnh hai nhóm còn lại (`Học đều` `n = 262`, `Ghé qua` `n = 283`), ta thấy **3 hành vi cốt lõi pro user làm mà số đông không làm**:
+
+1. **Dùng AI như "người đối thoại kiểm chứng ý hiểu" thay vì "nút bấm đọc hộ":**
+   - Ở nhóm **Học đều**, **50,2%** tin nhắn AI là bấm nút có sẵn và chỉ **0,28%** số lời bạn học AI hiện ra nhận được phản hồi. Ngược lại, nhóm Pro tự viết **75,5%** lượng chat và đáp lại **2,55%** lời bạn học AI (**cao gấp 9 lần** — tạo ra **81,4%** toàn bộ cuộc hội thoại với bạn học AI).
+   - Quan trọng hơn, ở 3 pro user học sâu thật, họ không dừng ở 1 lượt: khi chưa rõ họ hỏi nối tiếp 2–4 lượt (`T00830→T00831`, `T00884→T00885`, `T01431→T01433`), tự đưa ví dụ/ẩn dụ riêng để nhờ AI chấm (`T00846`, `T01491`, `T01681`), hoặc quay lại Sổ hiểu bài viết và sửa 2–3 lần sau nhận xét (`HVFE6ABE`: 19 ý, 29 lần nhận xét).
+2. **Học gắn liền video + nhịp đều theo bài (không tách rời chat khỏi video):**
+   - Nhóm Pro đạt tỷ lệ hoàn thành **66,9%** trên mỗi video mở ra (vs Học đều **46,7%**, Ghé qua **1,7%**) và 3 pro user học sâu đều đặt câu hỏi ngay tại mốc giây giữa video (1–5 phút), tốc độ 1x, 0 lần tua qua câu hỏi. Ngược lại, ca đối chứng `HV2F457E` cho thấy khi chat tách khỏi việc xem video (gửi ở mốc `0.0s`, 94,2% chuyển tab), tương tác lập tức trượt sang chào hỏi và thử phá bot.
+3. **Điều gì có thể "dạy" cho nhóm Học đều (262 người — 44,5%) qua thiết kế sản phẩm?**
+   - **Có thể dạy được** thói quen chuyển từ *bấm nút bị động* sang *trả lời ngắn → nêu lý do* và *viết Sổ hiểu bài*, vì nhóm Học đều **đã có sẵn nhịp quay lại (W1 54,2%) và xem video thật (66,3% tổng video xem hết)** — họ chỉ thiếu cú huých đúng thời điểm!
+   - Cụ thể: (a) Sau khi người học bấm nút *"giải thích đoạn này"* hoặc *"Vì sao mình chọn sai?"*, Snoop nên chốt bằng **1 câu hỏi kiểm tra ngược cực ngắn** (giống cách Ducky/Naveen kéo `HV2CCF09` và `HVE1F2C5` lên Mức 4); (b) Với Sổ hiểu bài (nơi 32,8% nhóm Học đều đã tò mò mở nhưng chỉ 21,2% viết), đưa sẵn khung điền 2 vế *"Ý chính là… / Ví dụ của mình là…"* ngay cuối video để xóa rào cản "trang giấy trắng".
+
+---
+
 ## Insight (mỗi insight có ít nhất 2 mã tin từ 2 người khác nhau)
-1.
-2.
+
+1. **Cơ chế "Bạn học AI hỏi vặn + Snoop chốt Đúng/Thiếu" là đòn bẩy mạnh nhất tạo ra tư duy kiến tạo (Mức 4), trong khi chỉ đếm số tin tự viết có thể nhận nhầm người "thử bot" thành pro user:**
+   - Trong 4 pro user đọc kỹ, phần lớn tin đạt Mức 4 (`neu_y_rieng`) xuất hiện khi học viên trả lời câu hỏi vặn của Ducky/Naveen/Cụt — lặp lại ở cả 4 người: `HV2CCF09` phân tích hậu quả hoàn phí sai (`T01004`: *"hoàn phí vừa ảnh hưởng khách hàng, vừa ảnh hưởng đến doanh nghiệp..."*, `T01441`: *"gửi đi mà sai thì ko thể thu hồi..."*), `HVE1F2C5` tự giải thích cách nén ngữ cảnh (`T00899`: *"Nén là tóm tắt các ý chính từ phần cũ..."*, `T01730`), `HVFE6ABE` liên hệ kinh nghiệm đẩy code lên GitHub (`T00972`: *"agent có thể tác động vào thứ ở thế giới vật lí..."*), và thậm chí chính `HV2F457E` cũng chỉ đạt Mức 4 đúng 2 lần khi đối đáp với Naveen (`T00995`, `T00997`).
+   - Tuy nhiên, nhóm Học đều gần như không kích hoạt vòng lặp này (chỉ trả lời **0,28%** lời bạn học AI vs **2,55%** ở nhóm Pro). Đồng thời, trường hợp `HV2F457E` (đứng #1 toàn data với 48 tin tự viết nhưng **44,9%** Mức 0 ở mốc `0.0s`, ví dụ `T01317`, `T01326`, `T01381`) khẳng định **không thể đồng nhất "nhắn nhiều" với "học sâu"**.
+
+2. **Lỗi "kẹt trạng thái bài tập (`lab`) và cắt cứng ngữ cảnh theo từng video lẻ" khiến Snoop trả lời lệch hoặc từ chối nhầm ngay tại các câu hỏi sâu nhất của Pro user:**
+   - Qua chấm tay 20 câu trả lời AI cho 4 pro user, có tới **30% (6/20)** câu bị lỗi nghiêm trọng và **lặp lại có hệ thống ở 3 người khác nhau**:
+     - **Kẹt kịch bản quiz đang mở (`lab=da_lam` / `chua_lam`):** Snoop bỏ qua hoàn toàn câu hỏi khái niệm mới của học viên và lặp lại đáp án quiz cũ — gặp ở `HVFE6ABE` (`T01707`: *"confusion matrix được tính như thế nào?"* nhưng AI dán lại công thức Precision/Recall; tương tự `T01877`), `HVE1F2C5` (chuỗi 4 tin liên tiếp `T01725`–`T01728`: *"cho ví dụ cụ thể về lọc kết quả công cụ"*, *"cho ví dụ"* nhưng AI lặp y nguyên giải đáp án A 4 lần không hề đưa ví dụ), và `HV2F457E` (`T00918`: *"MÁY TÍNH TAY ĐC XEM LÀ AI KO"* bị ép sang gợi ý quiz khác).
+     - **Từ chối nhầm do mất ngữ cảnh video/bài cùng ngày:** Gặp ở `HVFE6ABE` (`T00833`, `T00834` xin ví dụ về chi phí chìm & hiệu ứng neo chỉ 47 giây sau `T00832` nhưng Snoop bảo *"bài hiện tại chỉ giới thiệu lớp học"*), và `HVE1F2C5` (`T00976`: *"cho tôi ví dụ về capabilities trong system prompt"* ở video 6 Day 4 bị từ chối nhầm *"bài hôm nay chưa nói tới"* dù đã dạy ở video 3 cùng Day 4).
 
 **Đề xuất cho sản phẩm:**
+**Tách bộ định tuyến ý định (intent router) cho Snoop và mở rộng phạm vi RAG theo toàn bộ ngày học (`ngay_hoc`):** (1) Khi học viên đang mở câu quiz (`lab=chua_lam`/`da_lam`), chỉ chạy prompt chấm quiz nếu câu hỏi thực sự đề cập tới câu quiz đó — nếu là câu hỏi khái niệm mới hoặc yêu cầu *"cho ví dụ"*, chuyển ngay sang luồng giải thích kiến thức để chấm dứt lỗi lặp đáp án (`T01707`, `T01725`–`T01728`, `T00918`); (2) Cho phép Snoop truy xuất transcript của **cả ngày học (`ngay_hoc`) và lịch sử 3 lượt chat gần nhất** thay vì chỉ đoạn video hiện tại để loại bỏ hoàn toàn các ca từ chối nhầm (`T00834`, `T00976`).
 
 **Sự kiện còn thiếu:**
+**`quiz_answered` (kết quả làm câu hỏi bật lên giữa video và mini lab: `ma_cau_hoi`, `lan_thu`, `dung_hay_sai`, `thoi_diem_vn`, `da_hoi_snoop_truoc_do`)** — hiện log chỉ ghi gián tiếp qua `tua_qua_cau_hoi` và `dang_lam_bai` khi người học chat, nên ta không thể kiểm chứng xem sau khi hỏi Snoop (hoặc bị Snoop trả lời lệch như `T01725`–`T01728`), người học có trả lời đúng câu hỏi kế tiếp hay thực sự gỡ được chỗ vướng hay không.
+
+---
 
 ## Trả lời sếp (Bước 3)
 
 **Câu hỏi:** Sản phẩm có đang giúp người học hiểu bài trước buổi lớp không, và tính năng AI có đáng đầu tư tiếp không?
 
-**Kết luận** (Có / Không / Chưa đủ chứng cứ):
+**Kết luận:** **Chưa đủ chứng cứ** để khẳng định Preclass đang giúp số đông người học hiểu bài trước buổi lớp (vì thiếu dữ liệu đo kết quả hiểu bài và phần lớn người học rời đi trước khi vượt mốc kích hoạt), nhưng tính năng AI **đáng đầu tư tiếp có trọng tâm** — ưu tiên sửa lỗi kẹt ngữ cảnh ở Trợ giảng Snoop và nhân rộng cơ chế đối thoại hỏi vặn thay vì mở thêm tính năng mới.
 
 | Con số chứng minh | Định nghĩa | Mẫu số |
 |---|---|---|
-| | | |
-| | | |
-| | | |
+| **29,4%** kích hoạt 7 ngày & **48,0%** người dùng chỉ "Ghé qua" | Tỷ lệ học viên xem hết ≥ 1 video (≥ 80% thời lượng không trùng) trong 7 ngày từ lần vào đầu (173/589); và tỷ lệ người hoạt động `≤ 2 ngày` và `≤ 1 video` (283/589, W1 Retention chỉ **3,8%**). Riêng ở video, **46,8%** lượt mở (2.309/4.931) rời đi trước mốc 10%. | **589** học viên thật hoạt động trong kỳ đồng bộ 06/10–30/11/2026 *(đã lọc bỏ 79 TK test/UAT/nội bộ; video: 4.931 cặp HV × video hợp lệ)*. |
+| **16,3%** tin chat toàn hệ thống đạt mức đào sâu/kiến tạo (Mức 3–4), trong khi **51,3%** là không về bài hoặc bị động | Tỷ lệ tin gắn nhãn `hoi_sau` (12,0%) + `neu_y_rieng` (4,3%) theo Bộ nhãn A (Prompt v2 đạt 100% độ khớp trên tập kiểm 15 tin). Nhóm không về bài (`coc_loc`/`ngoai_bai`) chiếm **21,0%** và bị động (`bam_nut`/`dap_ngan`) chiếm **30,3%**. | **300** tin mẫu ngẫu nhiên từ 2.049 tin hợp lệ (Chặng 3), đối chiếu với **172** tin gắn nhãn toàn bộ của 4 Pro users (Chặng 4: 3/4 người sâu thật đạt **30,9%** Mức 3–4, 1/4 người chỉ nhắn nhiều có **44,9%** Mức 0). |
+| **75,0%** giữ chân Tuần 1 & **81,4%** lượt tự trả lời bạn học AI tập trung ở nhóm Pro (7,5% người dùng), nhưng **30,0%** (6/20) câu trả lời AI ở nhóm này bị lỗi ngữ cảnh | W1 Retention (quay lại ngày 7–13 từ `D0`) của 44 Pro users (33/44) so với Học đều (54,2%) và Ghé qua (3,8%); tỷ trọng lượt tự trả lời bạn học AI của Pro (136/167); và tỷ lệ câu trả lời của Snoop bị từ chối nhầm (`T00834`, `T00976`) hoặc lặp kịch bản quiz (`T01707`, `T01725`, `T00918`) khi chấm tay. | **44 / 589** học viên Pro đủ kỳ đo W1 (`D0 ≤ 23/11`, tổng mẫu W1 = 534); **167** tổng lượt tự trả lời bạn học AI; và **20** câu trả lời AI chấm tay (5 câu/người × 4 Pro users). |
 
 **Một đề xuất cho đội sản phẩm:**
+**Tập trung đầu tư vào "chất lượng ngữ cảnh + cầu nối kích hoạt tương tác" thay vì thêm tính năng AI mới:** (1) Khắc phục ngay lỗi Snoop bị kẹt trạng thái quiz (`lab=da_lam`/`chua_lam`) và mở rộng ngữ cảnh truy xuất theo cả ngày học (`ngay_hoc`) để giảm tỷ lệ trả lời lệch/từ chối nhầm từ 30% xuống < 5%; (2) Biến nút bấm gợi ý (đang chiếm **50,2%** lượng chat của 262 người nhóm Học đều) thành điểm khởi đầu của vòng đối thoại Socratic ngắn (Snoop trả lời xong gợi 1 câu hỏi phản tư ngắn hoặc 1 khung điền nhanh cho Sổ hiểu bài) để dịch chuyển nhóm Học đều sang học chủ động; song song tối ưu 2 phút đầu của các video Day 1–4 để chặn điểm rơi 46,8% trước mốc 10%.
 
 **Một điều tracking còn thiếu:**
+**Sự kiện ghi kết quả trả lời câu hỏi kiểm tra hiểu bài (`quiz_answered`: đúng/sai, lần thử, trước/sau khi hỏi AI) và nối với điểm hiểu bài/tham gia đầu buổi lớp** — hiện bộ log chỉ đo được *hành vi tiêu thụ* (xem video, gửi tin, mở Sổ) chứ chưa đo được *kết quả hiểu bài thực tế*, đồng thời thiếu bản nháp trước khi sửa trong Sổ hiểu bài và sự kiện đánh dấu "đã đọc / hữu ích" sau câu trả lời của AI. Vì thiếu dấu vết kết quả này (cộng nguy cơ thiên lệch tự chọn: học viên chăm mới xem đủ lâu để hỏi AI), nhóm chưa thể khẳng định quan hệ nhân quả rằng dùng AI làm tăng mức hiểu bài trước buổi lớp.

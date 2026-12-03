@@ -32,7 +32,19 @@
   .legend { display: flex; gap: 12px; font-size: 10.5px; color: #475569; margin-bottom: 6px; }
   .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: middle; }
   .chart-note { font-size: 11px; color: #334155; background: #f1f5f9; padding: 7px 9px; border-radius: 6px; margin-top: 6px; line-height: 1.35; }
-  .part-c { background: #fff; border: 1.5px dashed #cbd5e1; border-radius: 10px; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; color: #475569; font-size: 12px; }
+  .part-c-grid { display: grid; grid-template-columns: 1.45fr 1fr; gap: 14px; }
+  .seg-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }
+  .seg-card h3 { font-size: 13.5px; color: #0f172a; margin-bottom: 3px; }
+  .seg-card .q { font-size: 11px; color: #64748b; margin-bottom: 10px; }
+  .seg-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+  .seg-table th { text-align: left; background: #f8fafc; color: #334155; font-weight: 700; padding: 7px 8px; border-bottom: 1.5px solid #cbd5e1; }
+  .seg-table td { padding: 7px 8px; border-bottom: 1px solid #e2e8f0; color: #1e293b; vertical-align: top; line-height: 1.35; }
+  .seg-table tr.pro-row td { background: #eff6ff; font-weight: 500; }
+  .seg-pill { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 10px; font-weight: 700; margin-bottom: 2px; }
+  .pill-cas { background: #f1f5f9; color: #475569; }
+  .pill-reg { background: #fef3c7; color: #b45309; }
+  .pill-pro { background: #dbeafe; color: #1d4ed8; }
+  .sub { display: block; font-size: 9.8px; color: #64748b; font-weight: 400; margin-top: 1px; }
   .footer { margin-top: 12px; font-size: 10.5px; color: #64748b; display: flex; justify-content: space-between; }
 </style>
 </head>
@@ -159,14 +171,106 @@
     </div>
   </div>
 
-  <div class="section-title"><span>Phần C</span> Phân nhóm người dùng (Hoàn thiện ở Chặng 4)</div>
-  <div class="part-c">
-    <div><strong>Trạng thái:</strong> Khung Phần C sẽ được cập nhật sau khi hoàn thành phân nhóm mức chủ động và chân dung 4 Pro users ở Chặng 4.</div>
-    <div><strong>Nguồn dữ liệu:</strong> Chỉ chứa bảng đã tổng hợp (không có dữ liệu gốc hay nội dung tin người học).</div>
+  <div class="section-title"><span>Phần C</span> Phân nhóm người dùng (n = 589 HV hoạt động 06/10–30/11 · Đã kiểm 44 Pro users 100% lớp thật)</div>
+  <div class="part-c-grid">
+    <div class="seg-card">
+      <h3>So sánh 3 tính năng &amp; giữ chân theo nhóm hành vi</h3>
+      <div class="q">Chia theo 3 trục: số ngày hoạt động · số video ≥80% · số tin tự viết AI / số ý Sổ hiểu bài</div>
+      <table class="seg-table">
+        <thead>
+          <tr>
+            <th>Nhóm (số người · %)</th>
+            <th>W1 Retention</th>
+            <th>Video (≥80%)</th>
+            <th>Trợ giảng AI</th>
+            <th>Sổ hiểu bài (≥17/11)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="seg-pill pill-cas">Ghé qua</span><br><strong>283</strong> (48,0%)<span class="sub">≤2 ngày &amp; ≤1 video</span></td>
+            <td><strong>3,8%</strong><span class="sub">9 / 237 đủ kỳ</span></td>
+            <td><strong>1,7%</strong> cặp<span class="sub">TB 0,1 video/HV</span></td>
+            <td><strong>16,3%</strong> tự hỏi<span class="sub">7,7% bấm nút · 0,7% reply AI</span></td>
+            <td><strong>5,4%</strong> viết ý<span class="sub">4 / 74 (Mở→Viết: 14,8%)</span></td>
+          </tr>
+          <tr>
+            <td><span class="seg-pill pill-reg">Học đều</span><br><strong>262</strong> (44,5%)<span class="sub">≥3 ngày hoặc ≥2 video</span></td>
+            <td><strong>54,2%</strong><span class="sub">137 / 253 đủ kỳ</span></td>
+            <td><strong>46,7%</strong> cặp<span class="sub">TB 5,3 video/HV</span></td>
+            <td><strong>32,8%</strong> tự hỏi<span class="sub"><strong>50,2%</strong> bấm nút · 5,7% reply AI</span></td>
+            <td><strong>7,0%</strong> viết ý<span class="sub">14 / 201 (Mở→Viết: 21,2%)</span></td>
+          </tr>
+          <tr class="pro-row">
+            <td><span class="seg-pill pill-pro">Học chủ động (Pro)</span><br><strong>44</strong> (7,5%)<span class="sub">≥4 ngày, ≥2 vid, ≥5 chat/≥2 Sổ</span></td>
+            <td><strong>75,0%</strong><span class="sub">33 / 44 đủ kỳ</span></td>
+            <td><strong>66,9%</strong> cặp<span class="sub">TB 15,7 video/HV</span></td>
+            <td><strong>97,7%</strong> tự hỏi<span class="sub">24,5% bấm nút · <strong>52,3%</strong> reply AI</span></td>
+            <td><strong>17,9%</strong> viết ý<span class="sub">7 / 39 (Mở→Viết: 35,0%)</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="chart-note"><strong>Kiểm chứng độ sâu (172 tin của 4 Pro users):</strong> <strong>3/4 sâu thật</strong> (30,9% Mức 3–4, 0% Mức 0); <strong>1/4 chỉ nhắn nhiều</strong> (44,9% Mức 0 ở 0.0s). Chấm tay 20 câu AI: <strong>30% (6/20)</strong> kẹt quiz hoặc từ chối nhầm.</div>
+    </div>
+
+    <div class="seg-card">
+      <h3>Tập trung giá trị: 7,5% Pro users tạo bao nhiêu % hoạt động?</h3>
+      <div class="q">Tỷ trọng đóng góp của 3 nhóm trên từng chỉ số cốt lõi (100% = toàn bộ nhóm hoạt động)</div>
+      <div class="legend">
+        <span><i style="background:#2563eb"></i>Pro (7,5% HV)</span>
+        <span><i style="background:#f59e0b"></i>Học đều (44,5% HV)</span>
+        <span><i style="background:#cbd5e1"></i>Ghé qua (48,0% HV)</span>
+      </div>
+      <svg viewBox="0 0 460 195" width="100%" height="195">
+        <!-- Row 1: Người hoạt động -->
+        <text x="0" y="16" font-size="10.5" font-weight="600" fill="#334155">Người hoạt động (589)</text>
+        <rect x="0" y="22" width="34.5" height="16" fill="#2563eb" rx="2"/>
+        <rect x="34.5" y="22" width="204.7" height="16" fill="#f59e0b"/>
+        <rect x="239.2" y="22" width="220.8" height="16" fill="#cbd5e1" rx="2"/>
+        <text x="17" y="33.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">7.5%</text>
+        <text x="136" y="33.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">44.5%</text>
+        <text x="349" y="33.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">48.0%</text>
+
+        <!-- Row 2: Video xem hết -->
+        <text x="0" y="55" font-size="10.5" font-weight="600" fill="#334155">Video xem hết ≥80% (2.095 cặp)</text>
+        <rect x="0" y="61" width="151.8" height="16" fill="#2563eb" rx="2"/>
+        <rect x="151.8" y="61" width="304.5" height="16" fill="#f59e0b"/>
+        <rect x="456.3" y="61" width="3.7" height="16" fill="#cbd5e1" rx="1"/>
+        <text x="76" y="72.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">33.0%</text>
+        <text x="304" y="72.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">66.3%</text>
+
+        <!-- Row 3: Tin tự viết AI -->
+        <text x="0" y="94" font-size="10.5" font-weight="600" fill="#334155">Tin tự viết cho AI (1.110 tin)</text>
+        <rect x="0" y="100" width="258.5" height="16" fill="#2563eb" rx="2"/>
+        <rect x="258.5" y="100" width="127.0" height="16" fill="#f59e0b"/>
+        <rect x="385.5" y="100" width="74.5" height="16" fill="#cbd5e1" rx="2"/>
+        <text x="129" y="111.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">56.2%</text>
+        <text x="322" y="111.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">27.6%</text>
+        <text x="422" y="111.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">16.2%</text>
+
+        <!-- Row 4: Tự trả lời bạn học AI -->
+        <text x="0" y="133" font-size="10.5" font-weight="600" fill="#334155">Tự trả lời bạn học AI (167 lượt)</text>
+        <rect x="0" y="139" width="374.4" height="16" fill="#2563eb" rx="2"/>
+        <rect x="374.4" y="139" width="80.0" height="16" fill="#f59e0b"/>
+        <rect x="454.4" y="139" width="5.6" height="16" fill="#cbd5e1" rx="1"/>
+        <text x="187" y="150.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">81.4%</text>
+        <text x="414" y="150.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">17.4%</text>
+
+        <!-- Row 5: Số ý Sổ hiểu bài -->
+        <text x="0" y="172" font-size="10.5" font-weight="600" fill="#334155">Số ý Sổ hiểu bài (101 ý)</text>
+        <rect x="0" y="178" width="259.4" height="16" fill="#2563eb" rx="2"/>
+        <rect x="259.4" y="178" width="168.4" height="16" fill="#f59e0b"/>
+        <rect x="427.8" y="178" width="32.2" height="16" fill="#cbd5e1" rx="2"/>
+        <text x="130" y="189.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">56.4%</text>
+        <text x="343" y="189.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fff">36.6%</text>
+        <text x="444" y="189.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#334155">6.9%</text>
+      </svg>
+      <div class="chart-note"><strong>Cơ hội lớn nhất:</strong> 262 HV Học đều xem 66,3% video nhưng chỉ đáp <strong>0,28%</strong> lời bạn học AI (vs <strong>2,55%</strong> ở Pro) và 50,2% chat là bấm nút.</div>
+    </div>
   </div>
 
   <div class="footer">
-    <span>Quy tắc lọc N1: Loại dev (5), labcoach-k3 (21), (không ghi) (53) · N3: Khử trùng lặp khoảng xem, ngưỡng ≥80%</span>
+    <span>Quy tắc lọc N1: Loại dev (5), labcoach-k3 (21), (không ghi) (53) · N3: Khử trùng lặp khoảng xem, ngưỡng ≥80% · Chỉ chứa số tổng hợp (không có dữ liệu gốc/chữ người học)</span>
     <span>Xuất ngày 03/12/2026 · Preclass Lab 20</span>
   </div>
 </body>
